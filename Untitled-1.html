@@ -1,0 +1,132 @@
+   <!DOCTYPE html>
+<html>
+     <head>
+        <title>Learning CSS</title>
+        <style>
+            *{
+                font-size:x-large;
+            }
+
+            #bd{
+                background-color: rgba(215, 217, 211, 0.879);
+            }
+            h1{
+                color:rgb(219, 183, 242);
+                background-color: rgb(182, 218, 189);
+            }
+    
+
+            p{
+                color:rgb(219, 51, 79);
+            }
+            #purple{
+                background-color:rgb(221, 221, 185);
+            }
+            #oo{
+                background-color:aquamarine;
+            }
+            .styling{
+                background-color:antiquewhite; color:rgb(83, 83, 113);
+            }
+            #heading{
+                background-color:yellow;
+            }
+
+            h1,h2,h3{
+                border: 7px solid rgb(198, 25, 157);
+            }
+
+            h2,h3{
+                background-color: rgb(135, 115, 153);
+            }
+
+            #box1 p{
+                color:rgb(156, 75, 232);
+                height:50px;
+                width:100px;
+            }
+
+            /* #box1>p{
+                color:rgb(56, 63, 56);
+                height:100px;
+                width:100px; */
+            /* } */
+            #box1>p{
+                background-color:rgb(255,0,255);
+                width:50% 
+                /* 50 percent of parrents width*/
+            }
+            
+
+            #heading+p+p+p+div{
+                border:7px solid rgb(226, 157, 168);
+            }
+
+            #heading~p{
+                border: 7px solid rgb(44, 133, 155);
+            }
+            
+            input[type="password"]{
+                border: 7px solid rgb(236, 170, 85);
+            }
+            #heading{
+                height:200px;
+                background-color: rgb(235, 180, 180);
+            }
+
+        </style>
+        <link rel="stylesheet" href="style.css" type="text/css">
+     </head>   
+
+     <body id="bd">
+
+        <p>
+        <input type="text" placeholder="name here">
+        <input type="password" placeholder="passcode">
+        </p>
+        <h1 id="heading" class="styling">Beginner friendly tutorial of CSS</h1>
+        <p id="purple">Lorem, ipsum dolor sit amet consectetur adipisicing elit.
+        Facilis impedit corrupti in delectus tempora! Id quia sed dolorem velit nulla. 
+        Adipisci id mollitia totam dolorum officiis dolores quo impedit qui.</p>
+        <p id="oo">Lorem, ipsum dolor sit amet consectetur adipisicing elit.
+        Facilis impedit corrupti in delectus tempora! Id quia sed dolorem velit nulla. 
+        Adipisci id mollitia totam dolorum officiis dolores quo impedit qui.</p>
+        <p class="styling">Lorem, ipsum dolor sit amet consectetur adipisicing elit.
+        Facilis impedit corrupti in delectus tempora! Id quia sed dolorem velit nulla. 
+        Adipisci id mollitia totam dolorum officiis dolores quo impedit qui.</p>
+
+            <div id="box1">
+                <h2>Box 1</h2>
+                <p>This is paragraph 1 of box 1.</p>
+                <a href="https://www.google.com">Open Google</a>
+                <ul>
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JS</li>
+                </ul>
+                <div>
+                    <p>Grandchild of box1.</p>
+                </div>
+
+                 <div>
+                    <p>Great Grandchild of box1.</p>
+                </div>
+            </div>
+
+            <div id="box2">
+                <h2 id="head2">Box 2</h2>
+                <h3>Sub para</h3>
+                <p>Salvatore~ LANA DEL RAY
+                </p>                
+            </div>
+
+            <div id="box3">
+                <h2>Box 3</h2>
+                <h3>BYE BYE BYE</h3> 
+                <p>hurr owe soqsje3 deepika sharma prinja i am a naccisisit self love
+                    so wtf you gonna judge idcc id dont care
+                </p>               
+            </div>
+     </body>
+</html>
+thank zuu

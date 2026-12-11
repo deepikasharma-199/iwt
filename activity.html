@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            box-sizing : border-box;
+            margin:0;
+            padding:0;
+        }
+        html{
+            scroll-behavior:smooth;
+
+        }
+        .maybe{
+            display: flex;
+            justify-content: space-evenly;
+        }
+        body{
+            font-family:arial,Arial,Helvetica,sans-serif;
+            background-color:#eef2fb;
+            color:#333;
+            line-height: 1.5;
+        }
+        .navbar{
+            background-color: #0d1117;
+            padding:14 px 20 px;
+        }
+        .navbar a:hover{
+            color:aqua;
+
+        }
+        .hero{
+            background:linear-gradient(90deg #1a1aff 0% #1e5fd8 50%,#14b8a6 100%);
+            color: #fff;
+            text-align:center;
+            padding:50 px 20px;
+
+        }
+        .hero h1{
+            font-size:28px;
+            margin-bottom:10px;
+
+        }
+        .hero p{
+            font-size:13px;
+
+        }
+        main{
+            padding:30px 15px;
+        }
+        .card{
+            position:relative;
+            max-width:560px;
+            margin:0 auto 30px auto;
+            padding:20px;
+            background-color:#eef2fb;
+            border:2px solid #1a1aff;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba;
+            
+        }
+    </style>
+</head>
+<body>
+    <nav class="maybe">
+        <a href="#top">Home</a>
+            <a href="#about">About</a>
+            <a href="display">Display Demo</a>
+        
+    </nav>
+    <header class="card" id="about">
+        <h1>My Student profile</h1>
+        <p>Practising Backgrounds,borders,margins,padding,box model,display and positioning</p>
+    </header>
+
+    <main>
+        <section class="card" id="about">
+            <span  class="badge">NEW</span>
+            <h2>Aman Sharma</h2>
+            <p class="meta">Course:BCA &nbsp; [&nbsp; Semester: 1</p>
+            <div class="tags">
+                <span class="tag">HTML</spam>
+                <span class="tag">CSS</spam>
+                <span class="tag">git</spam>
+            </div>
+        </section>
+        <section class="card" id="display">
+            <h2>Display demo</h2>
+            <h3>display: block</h3>
+            <div class="box block">Block 1</div>
+            <div class="box block">Block 2</div>
+            <h3>Display: Inline</h3>
+            <span class="box inline">Inline 1</span>
+            <span class="box inline">Inline 2</span>
+            <h3>Display: Inline Block</h3>
+            <div class="box inline block">Inline Block 1</div>
+            <div class="box inline block">Inline Block 2</div>
+        </section>
+        <a href="#top" class="top-btn">Top &uarr</a>
+    </main>
+</body>
+</html>

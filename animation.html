@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #parent{
+            background-color: aquamarine;
+            width: 100px;
+            height: 100px;
+        }
+        #child{
+            background-color: black;
+            animation-timing-function: ease-in;
+            animation-duration: 2s;
+            animation-iteration-count: 3;
+            animation-timing-function: 3 ;
+            width: 50px;
+            height: 50px;
+        }
+         @keyframes move{
+            from{
+                background-color: blue;
+                transform: translateX(10px);
+            } to{
+                background-color: red;
+            }
+         }
+    </style>
+</head>
+<body>
+    <div id="parent">
+        <div id="child">
+
+        </div>
+    </div>
+</body>
+</html>

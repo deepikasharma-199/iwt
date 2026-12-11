@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        a:link{
+            color:rgb(237, 242, 242);
+            background-color: rgb(195, 155, 155);
+            padding: 10px;
+
+        }
+        a:hover{
+            color:rgb(189, 77, 161);
+        }
+        a:active{
+            background-color: bisque;
+        }
+        a:visited{
+            color:darkolivegreen
+        }
+        ul li:first-child{
+            background-color: rgb(176, 176, 220);
+        }
+        ul li:last-child{
+            background-color: rgb(132, 132, 219);
+        }
+        label{
+            color: blueviolet;
+            background-color: beige;
+        }
+        input:focus{
+            outline:none;
+            color: rgb(57, 62, 56);
+            background-color: rgb(235, 131, 131);
+            border: 10px dashed transparent;
+
+        }
+        ul li:nth-child(2n){
+            background-color: darksalmon;
+        }
+        #parent{
+            background-color: aquamarine;
+        }
+        #child{
+            background-color: bisque;
+            transition: width transform 1000ms ease-in 500ms;
+
+        }
+        #parent:hover #child{
+            transform:translate(500px);
+            width:40px;
+        }
+    </style>
+</head>
+<body>
+ <h1>learningpseudo class ----link,hover,jjactive,visited used on anchor tag
+    first child nth child
+ </h1> 
+ <p> 
+    <a href="abc.com">click me</a>
+ </p> 
+ <ul>
+    <li>child 1</li>
+    <li>child 2</li>
+    <li>child 3</li>
+    <li>child 4</li>
+    <li>child 5</li>
+    <li>child 6</li>
+    <li>child 7</li>
+ </ul> 
+ <label for="mail">Enter your email</label>
+ <input id="mail" type="email" placeholder="enter valid email" name="email">
+<div id="parent">parent
+    <div id="child">child</div>
+</div>
+</body>
+</html>

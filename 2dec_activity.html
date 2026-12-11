@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>StyleHub</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        /* NAVBAR */
+        nav {
+            background-color: black;
+            color: white;
+            padding: 25px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav h2 {
+            font-size: 24px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+        }
+
+        /* HERO SECTION */
+        .hero {
+            background-color: #f7f8f9;
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        .hero h1 {
+            font-size: 40px;
+            margin-bottom: 25px;
+            animation: popup 3s infinite;
+        }
+
+        .hero p {
+            font-size: 20px;
+            margin-bottom: 25px;
+            animation: popup 3s infinite;
+            animation-delay: 0.3s;
+        }
+
+        .hero button {
+            background-color: black;
+            color: white;
+            padding: 15px 30px;
+            border: none;
+            cursor: pointer;
+        }
+
+        /* SALE BANNER */
+        .sale {
+            background-color: #e63946;
+            color: white;
+            padding: 25px;
+            font-size: 25px;
+            font-weight: bold;
+            overflow: hidden;
+            white-space: nowrap;
+        }
+
+        .sale h2 {
+            animation: slideleft 5s linear infinite;
+        }
+
+        /* WELCOME POPUP ANIMATION */
+        @keyframes popup {
+
+            0% {
+                opacity: 0;
+                transform: translateY(30px) scale(0.8);
+            }
+
+            50% {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+
+            100% {
+                opacity: 0;
+                transform: translateY(-20px) scale(0.8);
+            }
+
+        }
+
+        /* MEGA SALE LEFT SLIDING ANIMATION */
+        @keyframes slideleft {
+
+            0% {
+                transform: translateX(100%);
+            }
+
+            100% {
+                transform: translateX(-100%);
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav>
+
+        <h2>StyleHub</h2>
+
+        <div>
+            <a href="#">Home</a>
+            <a href="#">Products</a>
+            <a href="#">Contact</a>
+        </div>
+
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+
+        <h1>Welcome to StyleHub</h1>
+
+        <p>
+            Discover the latest fashion trends and upgrade your style
+            with our exclusive collection.
+        </p>
+
+        <button>Explore Collection</button>
+
+    </section>
+
+    <!-- MEGA SALE BANNER -->
+    <section class="sale">
+
+        <h2>MEGA SALE - 50% OFF</h2>
+
+    </section>
+
+</body>
+</html>
