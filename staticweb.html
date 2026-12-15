@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Travel Agency</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* HEADER */
+.header {
+    height: 65px;
+    background: #174b9b;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 17%;
+    color: white;
+}
+
+.logo {
+    font-size: 21px;
+    font-weight: bold;
+}
+
+.header-right {
+    text-align: right;
+    font-size: 10px;
+}
+
+.header-top {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.header-top input {
+    width: 100px;
+    height: 22px;
+    padding: 5px;
+    border: 1px solid #ddd;
+    border-radius: 2px;
+    background: white;
+    color: #333;
+    font-size: 10px;
+}
+
+.header-right p {
+    margin-top: 5px;
+    font-weight: bold;
+}
+
+/* NAVBAR */
+nav {
+    height: 25px;
+    background: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+nav a {
+    color: #26364a;
+    font-size: 8px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #174b9b;
+}
+
+/* HERO BACKGROUND */
+.hero {
+    height: 340px;
+
+    background:
+    linear-gradient(rgba(0,30,65,0.12),
+                    rgba(0,30,65,0.12)),
+    url("https://images.unsplash.com/photo-1501785888041-af3ef285b470")
+    center / cover no-repeat;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 20px;
+}
+
+.hero h3 {
+    font-size: 19px;
+    font-weight: normal;
+    margin-bottom: 0;
+}
+
+.hero h1 {
+    font-size: 34px;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+/* SEARCH BAR */
+.search-box {
+    display: flex;
+    align-items: center;
+    width: 490px;
+    height: 39px;
+    background: white;
+    border-radius: 30px;
+    overflow: hidden;
+}
+
+.search-box select {
+    flex: 1;
+    min-width: 0;
+    height: 100%;
+    border: none;
+    outline: none;
+    background: white;
+    color: #758393;
+    font-size: 10px;
+    padding: 0 12px;
+    border-right: 1px solid #ddd;
+}
+
+.search-box button {
+    width: 120px;
+    height: 100%;
+    background: #ffad24;
+    color: white;
+    font-size: 9px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+}
+
+.search-box button:hover {
+    background: #f39b00;
+}
+
+/* BEST OFFERS */
+.offers {
+    background: #eaf5ff;
+    min-height: 220px;
+    text-align: center;
+    padding: 34px 20px;
+}
+
+.offers h2 {
+    color: #172c46;
+    font-size: 19px;
+    margin-bottom: 4px;
+}
+
+.offers p {
+    color: #596a7c;
+    font-size: 9px;
+    margin-bottom: 20px;
+}
+
+/* THREE SMALL IMAGES */
+.offer-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+}
+
+.offer-card {
+    width: 160px;
+    background: white;
+    overflow: hidden;
+}
+
+.offer-card img {
+    width: 100%;
+    height: 100px;
+    object-fit: cover;
+}
+
+.offer-card h3 {
+    color: #174b9b;
+    font-size: 12px;
+    padding: 8px;
+}
+
+/* FOOTER */
+footer {
+    background: #174b9b;
+    color: white;
+    text-align: center;
+    padding: 13px;
+    font-size: 10px;
+}
+
+/* MOBILE RESPONSIVE */
+@media(max-width: 650px) {
+
+    .header {
+        padding: 12px;
+        height: auto;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    nav {
+        height: auto;
+        padding: 12px;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .hero {
+        height: 340px;
+    }
+
+    .hero h3 {
+        font-size: 15px;
+    }
+
+    .hero h1 {
+        font-size: 25px;
+    }
+
+    .search-box {
+        width: 100%;
+        height: auto;
+        flex-wrap: wrap;
+        border-radius: 12px;
+    }
+
+    .search-box select {
+        width: 33.33%;
+        flex: none;
+        height: 38px;
+        padding: 4px;
+        font-size: 8px;
+    }
+
+    .search-box button {
+        width: 100%;
+        height: 38px;
+    }
+
+    .offer-container {
+        flex-wrap: wrap;
+    }
+
+    .offer-card {
+        width: 140px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="header">
+
+    <div class="logo">
+        TRAVEL AGENCY
+    </div>
+
+    <div class="header-right">
+
+        <div class="header-top">
+            <span>📍 FIND US</span>
+            <input type="text" placeholder="Search">
+        </div>
+
+        <p>CALL US TOLL FREE : 1-800-987-9879</p>
+
+    </div>
+
+</header>
+
+<!-- NAVIGATION -->
+<nav>
+    <a href="#">HOME</a>
+    <a href="#">TOURS</a>
+    <a href="#">ABOUT US</a>
+    <a href="#">DISCOVER</a>
+    <a href="#">EVENTS</a>
+    <a href="#">REWARDS</a>
+    <a href="#">TRAVEL BLOG</a>
+    <a href="#">CONTACT US</a>
+</nav>
+
+<!-- BEACH / MOUNTAIN IMAGE -->
+<section class="hero">
+
+    <h3>LET US TAKE YOU TO YOUR</h3>
+
+    <h1>DREAM DESTINATIONS</h1>
+
+    <!-- CENTER SEARCH BAR -->
+    <div class="search-box">
+
+        <select>
+            <option>ASIA</option>
+            <option>EUROPE</option>
+            <option>AMERICA</option>
+            <option>AFRICA</option>
+        </select>
+
+        <select>
+            <option>ALL COUNTRIES</option>
+            <option>INDIA</option>
+            <option>FRANCE</option>
+            <option>ITALY</option>
+            <option>THAILAND</option>
+        </select>
+
+        <select>
+            <option>YOUR BUDGET ($)</option>
+            <option>$500 - $1000</option>
+            <option>$1000 - $2000</option>
+            <option>$2000+</option>
+        </select>
+
+        <button onclick="findTours()">
+            FIND YOUR TOURS
+        </button>
+
+    </div>
+
+</section>
+
+<!-- BEST OFFERS -->
+<section class="offers">
+
+    <h2>BEST OFFERS</h2>
+
+    <p>CHECK OUT OUR TOP-RATED TOURS</p>
+
+    <div class="offer-container">
+
+        <div class="offer-card">
+            <img
+            src="https://images.unsplash.com/photo-1519046904884-53103b34b206"
+            alt="Beach tour">
+            <h3>BEACH TOURS</h3>
+        </div>
+
+        <div class="offer-card">
+            <img
+            src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee"
+            alt="Mountain tour">
+            <h3>MOUNTAIN TOURS</h3>
+        </div>
+
+        <div class="offer-card">
+            <img
+            src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963"
+            alt="European tour">
+            <h3>EUROPE TOURS</h3>
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+    © 2026 TRAVEL AGENCY
+</footer>
+
+<script>
+function findTours() {
+    alert("Find your dream destination!");
+}
+</script>
+
+</body>
+</html>
