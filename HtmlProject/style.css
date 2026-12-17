@@ -1,0 +1,478 @@
+
+/* ===== GENERAL ===== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #0b0b1e;
+    color: white;
+    font-family: Arial, sans-serif;
+    overflow-x: hidden;
+}
+
+span {
+    color: #a78bfa;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* ===== NAVBAR ===== */
+
+.navbar {
+    background: rgba(11, 11, 30, 0.97);
+    border-bottom: 1px solid #29294b;
+    padding: 15px 0;
+}
+
+.navbar-brand span {
+    color: #a78bfa;
+}
+
+.nav-link {
+    color: #ccc !important;
+    margin-left: 18px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: #a78bfa !important;
+}
+
+/* ===== BUTTONS ===== */
+
+.btn-purple {
+    background: linear-gradient(135deg, #8b5cf6, #6d28d9);
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 7px;
+    transition: 0.3s;
+}
+
+.btn-purple:hover {
+    background: #a78bfa;
+    color: white;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 20px #8b5cf655;
+}
+
+/* ===== HERO ===== */
+
+.hero {
+    background: radial-gradient(circle at 80% 40%, #30205b, #0b0b1e 65%);
+}
+
+.min-vh-75 {
+    min-height: 570px;
+}
+
+.tagline {
+    color: #a78bfa;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
+.hero h1,
+.page-hero h1 {
+    font-size: clamp(38px, 6vw, 65px);
+    font-weight: 900;
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.hero-text {
+    color: #aaaac0;
+    max-width: 500px;
+    margin-bottom: 30px;
+    line-height: 1.8;
+}
+
+.hero-icon {
+    font-size: 150px;
+    animation: float 3s ease-in-out infinite;
+    filter: drop-shadow(0 0 30px #8b5cf6);
+}
+
+/* ===== PAGE HERO ===== */
+
+.page-hero {
+    padding: 90px 20px;
+    background: radial-gradient(ellipse at top, #30205b, #0b0b1e 70%);
+}
+
+.page-hero p:last-child {
+    color: #aaaac0;
+}
+
+/* ===== SECTION HEADING ===== */
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.section-heading h2 {
+    font-size: 35px;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.section-heading > p:last-child {
+    color: #aaaac0;
+}
+
+/* ===== FEATURE CARDS ===== */
+
+.feature-card {
+    background: #15152f;
+    border: 1px solid #29294b;
+    border-radius: 12px;
+    padding: 30px;
+    transition: 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-8px);
+    border-color: #a78bfa;
+    box-shadow: 0 10px 30px #8b5cf622;
+}
+
+.feature-icon {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.feature-card p {
+    color: #aaaac0;
+    font-size: 14px;
+    margin: 15px 0;
+}
+
+.feature-card a,
+.text-link {
+    color: #a78bfa;
+    font-weight: bold;
+}
+
+/* ===== GAME CARDS ===== */
+
+.game-card,
+.animation-card,
+.tournament-card {
+    background: #15152f;
+    border: 1px solid #29294b;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.game-card:hover,
+.animation-card:hover,
+.tournament-card:hover {
+    transform: translateY(-8px);
+    border-color: #a78bfa;
+    box-shadow: 0 10px 30px #8b5cf622;
+}
+
+.game-image {
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 85px;
+}
+
+.action {
+    background: linear-gradient(135deg, #431b64, #1c1640);
+}
+
+.racing {
+    background: linear-gradient(135deg, #702b43, #271536);
+}
+
+.adventure {
+    background: linear-gradient(135deg, #184e5b, #17213e);
+}
+
+.sports {
+    background: linear-gradient(135deg, #23543d, #19213e);
+}
+
+.puzzle {
+    background: linear-gradient(135deg, #5c3c78, #222044);
+}
+
+.fantasy {
+    background: linear-gradient(135deg, #6c345c, #261d48);
+}
+
+.card-body {
+    padding: 25px;
+}
+
+.card-body h4 {
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.card-body p {
+    color: #aaaac0;
+    font-size: 14px;
+}
+
+.category {
+    color: #a78bfa;
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+/* ===== ANIMATIONS ===== */
+
+.animation-visual {
+    height: 240px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 80px;
+}
+
+.visual-one {
+    background: linear-gradient(135deg, #27184f, #132b4c);
+}
+
+.visual-two {
+    background: linear-gradient(135deg, #48205c, #1c1947);
+}
+
+.visual-three {
+    background: linear-gradient(135deg, #164d58, #261b50);
+}
+
+.visual-four {
+    background: linear-gradient(135deg, #573b23, #251947);
+}
+
+.orbit {
+    animation: rotate 7s linear infinite;
+}
+
+.pulse-circle {
+    animation: pulse 1.5s infinite;
+}
+
+.bounce-icon {
+    animation: bounce 1.5s infinite;
+}
+
+.spin-icon {
+    animation: rotate 4s linear infinite;
+}
+
+.animation-banner {
+    padding: 50px;
+    border-radius: 15px;
+    background: linear-gradient(120deg, #301c59, #161632);
+}
+
+.animation-banner h2 {
+    font-size: 38px;
+    font-weight: bold;
+}
+
+.animation-banner p:not(.tagline) {
+    color: #ccc;
+}
+
+.banner-emoji {
+    font-size: 100px;
+    animation: float 3s infinite;
+}
+
+/* ===== TOURNAMENTS ===== */
+
+.tournament-hero {
+    background: radial-gradient(ellipse at top, #4a205c, #0b0b1e 70%);
+}
+
+.tournament-card {
+    padding: 30px;
+}
+
+.tournament-icon {
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+.tournament-card h4 {
+    font-weight: bold;
+    margin: 12px 0;
+}
+
+.tournament-card > p {
+    color: #aaaac0;
+    font-size: 14px;
+}
+
+.event-info {
+    border-top: 1px solid #30304d;
+    margin: 20px 0;
+    padding-top: 15px;
+}
+
+.event-info p {
+    color: #ccc;
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+/* ===== CTA ===== */
+
+.cta-section {
+    margin: 40px 20px 70px;
+    padding: 70px 20px;
+    border-radius: 15px;
+    background: linear-gradient(135deg, #21163e, #301c59);
+}
+
+.cta-section h2 {
+    font-size: 38px;
+    font-weight: 900;
+}
+
+/* ===== FOOTER ===== */
+
+footer {
+    border-top: 1px solid #29294b;
+    padding: 30px 15px;
+    text-align: center;
+}
+
+footer h4 {
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+footer h4 span {
+    color: #a78bfa;
+}
+
+footer p {
+    color: #aaaac0;
+    font-size: 13px;
+    margin-top: 10px;
+}
+
+/* ===== CSS ANIMATIONS ===== */
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-18px);
+    }
+}
+
+@keyframes rotate {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes pulse {
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.3);
+    }
+}
+
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-25px);
+    }
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+
+@media (max-width: 991px) {
+    .navbar-nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .nav-link {
+        margin: 5px 10px;
+    }
+
+    .hero {
+        text-align: center;
+    }
+
+    .hero-text {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-icon {
+        font-size: 110px;
+        margin-top: 35px;
+    }
+}
+
+@media (max-width: 576px) {
+    .hero h1,
+    .page-hero h1 {
+        font-size: 38px;
+    }
+
+    .section-heading h2 {
+        font-size: 27px;
+    }
+
+    .navbar-brand {
+        font-size: 23px !important;
+    }
+
+    .nav-link {
+        font-size: 12px;
+        margin: 3px 7px;
+    }
+
+    .animation-banner {
+        padding: 30px 20px;
+        text-align: center;
+    }
+
+    .animation-banner h2,
+    .cta-section h2 {
+        font-size: 29px;
+    }
+
+    .hero-icon {
+        font-size: 90px;
+    }
+}
